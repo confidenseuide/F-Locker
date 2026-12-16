@@ -33,5 +33,5 @@ buildTypes {
 }
 
 dependencies {  
-    implementation ("io.github.confidenseuide:BackgroundWorkAroundLib:14.0")  
+    implementation ("io.github.confidenseuide:BackgroundWorkAroundLib:17.0")  
 }
