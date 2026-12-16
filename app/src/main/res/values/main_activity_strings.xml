@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_activity_unsupported">Work Profile / Second Space / or other non-system users is not supported!</string>
+    <string name="main_activity_system_pass">Set system screen lock password before using this app!</string>    
+    <string name="main_activity_welcome_text">
+        Hi. This is a screen locking app adding a second protection level over your system lock screen!
+        \n
+        \n
+        Use it only together with your system password, and disable biometrics.
+        \n
+        \n
+        This app requires its own password before the system one.
+        \n
+        \n
+        If you set a password in the app, and you (or someone else) bypass it through Safe Mode, or enter a Duress Password, or your system prevents this app from launching its lock screen, then entering any incorrect system password longer than 4 characters will trigger a data wipe.
+        \n
+        \n
+        You can use this app if you don\'t want to give anyone access to your data and want to permanently destroy any possibility of it.
+        \n
+        \n
+        You can add any number of Duress Passwords! Since no one knows how many there are, no one can force you to reveal your real password!
+    </string>
+    <string name="main_activity_welcome_title">F-Locker</string>
+    <string name="main_activity_ok">OK</string>
+    <string name="main_activity_update_password">Update unlock password</string>
+    <string name="main_activity_set_password">Set unlock password</string>
+    <string name="main_activity_password_saved">Password saved</string>
+    <string name="main_activity_enter_password">Enter a password</string>
+    <string name="main_activity_add_duress_title">Add Duress Password:</string>
+    <string name="main_activity_add_duress_hint">New Duress Password</string>
+    <string name="main_activity_add_duress_dialog_title">Add Duress Password</string>
+    <string name="main_activity_save">Save</string>
+    <string name="main_activity_cancel">Cancel</string>
+    <string name="main_activity_duress_added">Duress password added</string>
+    <string name="main_activity_duress_removed">Duress password removed</string>
+    <string name="main_activity_hash_prefix">hash:</string>
+    <string name="main_activity_dnd_switch">Background autostart restriction bypass</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locker_activity_title">Device is Locked</string>
+    <string name="locker_activity_password_hint">Enter Password</string>
+    <string name="locker_activity_unlock_button">Unlock</string>
+    <string name="locker_activity_empty_password">Password cannot be empty</string>
+    <string name="locker_activity_wrong_password">Wrong password</string>
+</resources>
